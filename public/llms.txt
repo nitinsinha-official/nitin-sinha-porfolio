@@ -1,0 +1,28 @@
+# Nitin Sinha
+
+> Official portfolio of Nitin Sinha — Co-Founder & Product Head at LeoVantage Web Studio, B.Tech CSE student at CSIT Durg (CSVTU Bhilai), Full-Stack Web & Mobile App Developer, Blender 3D Artist, and Game Developer.
+
+## Identity & Quick Facts
+- **Full Name:** Nitin Sinha
+- **Role:** Co-Founder & Product Head, LeoVantage Web Studio (co-founded with Gulesh Patel)
+- **Education:** B.Tech Computer Science & Engineering (1st Sem), Chhatrapati Shivaji Institute of Technology (CSIT), Durg (CSVTU Bhilai)
+- **Location:** Durg / Bhilai, Chhattisgarh, India
+- **Portfolio URL:** https://nitinsinha-official.github.io/nitin-sinha-porfolio/
+- **Agency Website:** https://leovantagewebstudio.com
+- **Instagram:** https://instagram.com/nitinsinha.official
+- **GitHub:** https://github.com/nitinsinha-official
+- **Email:** nitinsinhacsit@gmail.com
+- **Phone / WhatsApp:** +91 6265946072, +91 6264972400
+
+## Core Skills
+- **Web & App Development:** Next.js, React, TypeScript, Tailwind CSS, Node.js, Firebase, Capacitor, React Native / Expo
+- **3D & Real-Time Graphics:** Blender (hard-surface & automotive modeling, PBR materials, glTF 2.0), Three.js / React Three Fiber
+- **Game Development:** Unity, Godot, C, Python
+- **Systems & IoT:** Custom CMS/ERP dashboards, ESP32 RFID attendance integration, Gemini AI APIs
+
+## Key Projects Built
+1. **LeoVantage Web Studio** (`https://www.leovantagewebstudio.com/`) — Agency website and digital business platform showcasing services, co-founder profiles, consultation booking, and client reviews.
+2. **Patel Institute Dongargaon (PID)** (`https://www.patelinstitutedgn.in/`) — Complete education ecosystem uniting a Next.js 16 website, Admin Portal, Student & Parent Android apps (`in.patelinstitutedgn.studentapp`, `in.patelinstitutedgn.parentapp`), Gemini AI routes, and ESP32 RFID hardware attendance sync.
+3. **Vastu Purush / Vastutej Infratech** — Brand website paired with a custom React 19 construction site management ERP with Firebase ledgers, Recharts analytics, and jsPDF billing.
+4. **Architect Sohan Mali Studio** — Luxury editorial architecture portfolio powered by React 18, TypeScript, Firebase Realtime Database, Cloudinary, and a custom Electron + Express CMS.
+5. **Hoonicorn: Widebody 3D Build** — Custom Ken Block Hoonicorn Mustang RTR widebody 3D model prepared in Blender (35 PBR materials, 19 textures) and rendered interactively via glTF 2.0 WebGL.
