@@ -10,12 +10,12 @@ import {
   useGLTF,
 } from "@react-three/drei";
 import * as THREE from "three";
-import type { LabModel } from "@/data/portfolioData";
+import { withBase, type LabModel } from "@/data/portfolioData";
 
 const FLOOR_Y = -0.52;
 
 // Preload Hoonicorn .glb so it opens instantaneously in both inline and fullscreen views
-useGLTF.preload("/models/hoonicorn/Hoonicorn_Ken_Block.glb");
+useGLTF.preload(withBase("/models/hoonicorn/Hoonicorn_Ken_Block.glb"));
 
 /**
  * Custom .glb Loader:

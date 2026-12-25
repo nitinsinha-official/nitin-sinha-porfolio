@@ -9,7 +9,7 @@ import {
   useTransform,
 } from "framer-motion";
 import { Sparkles } from "lucide-react";
-import { HERO_DATA, SITE_META } from "@/data/portfolioData";
+import { HERO_DATA, SITE_META, withBase } from "@/data/portfolioData";
 import { usePortfolioMode } from "@/context/ModeContext";
 
 const SPRING_TACTILE = { type: "spring" as const, stiffness: 280, damping: 22 };
@@ -80,7 +80,7 @@ export function HeroDesk() {
     <section
       id="home"
       style={{
-        backgroundImage: "url('/images/hero-bg.jpg')",
+        backgroundImage: `url('${withBase("/images/hero-bg.jpg")}')`,
       }}
       className="relative min-h-screen pt-20 pb-0 flex flex-col justify-between bg-[#F5F2EB] bg-cover bg-center bg-no-repeat overflow-hidden border-b border-[#D8D2C5]"
     >

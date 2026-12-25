@@ -1,5 +1,8 @@
 export type PortfolioMode = "recruiter" | "friend";
 
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || "";
+export const withBase = (path: string) => `${BASE_PATH}${path}`;
+
 export interface NavItem {
   id: string;
   label: string;
@@ -118,7 +121,7 @@ export const SITE_META = {
   location: "Durg / Bhilai, Chhattisgarh",
   coordinates: "21.1904° N, 81.2849° E",
   college: "B.Tech CSE · 1st Sem · CSIT Durg (CSVTU Bhilai)",
-  portraitPath: "/nitin-cutout.png",
+  portraitPath: withBase("/nitin-cutout.png"),
   email: "nitinsinhacsit@gmail.com",
   phones: ["6265946072", "6264972400"],
   instagramHandle: "@nitinsinha.official",
@@ -432,7 +435,7 @@ export const LAB_MODELS: LabModel[] = [
     name: "Hoonicorn · Ken Block RTR",
     subtitle: "Widebody Mustang · 35 PBR Materials & 19 Embedded Textures",
     type: "sports-car",
-    glbPath: "/models/hoonicorn/Hoonicorn_Ken_Block.glb",
+    glbPath: withBase("/models/hoonicorn/Hoonicorn_Ken_Block.glb"),
     polyCount: "35 Materials · 19 Textures",
     renderEngine: "Blender glTF 2.0 / PBR",
     notes: "Full Hoonicorn Mustang RTR widebody build exported from Blender with 35 PBR materials and 19 embedded texture maps.",
@@ -498,7 +501,7 @@ export const LAB_PROJECTS: LabProject[] = [
 export const LEOVANTAGE_DATA = {
   name: "LeoVantage Web Studio",
   domain: "leovantagewebstudio.com",
-  logo: "/images/leovantage/logo.jpg",
+  logo: withBase("/images/leovantage/logo.jpg"),
   roleBadge: "Co-Founder & Product Head",
   tagline: "Digital Product & Web Studio — Co-Founded by Nitin Sinha & Gulesh Patel.",
   shortBioPro:
@@ -569,7 +572,7 @@ export const WEB_PROJECTS_DATA: WebProjectItem[] = [
     client: "LeoVantage Web Studio · Technology & Digital Solutions",
     year: "2026",
     status: "Live in Production",
-    image: "/images/projects/leovantage-hero.jpg",
+    image: withBase("/images/projects/leovantage-hero.jpg"),
     previewBg: "#2E155A",
     imageFit: "cover",
     proSummary:
@@ -647,7 +650,7 @@ export const WEB_PROJECTS_DATA: WebProjectItem[] = [
     client: "Patel Institute Dongargaon · Education",
     year: "2026",
     status: "Live in Production",
-    image: "/images/projects/pid-hero.jpg",
+    image: withBase("/images/projects/pid-hero.jpg"),
     previewBg: "#0F42A3",
     proSummary:
       "Complete 5-part digital ecosystem uniting the Next.js 16 institute website, centralized admin portal, Student & Parent Android apps, Gemini AI workflows, and ESP32 RFID smart attendance hardware.",
@@ -796,7 +799,7 @@ export const WEB_PROJECTS_DATA: WebProjectItem[] = [
     client: "Architect Sohan Mali Studio · Architecture & Interior Design",
     year: "2026",
     status: "Live in Production",
-    image: "/images/projects/sohan-mali-hero.jpg",
+    image: withBase("/images/projects/sohan-mali-hero.jpg"),
     imageFit: "cover",
     proSummary:
       "Luxury editorial architecture website powered by real-time Firebase sync and a custom Electron + Express + Cloudinary CMS panel supporting bilingual (Hindi & English) categories.",
