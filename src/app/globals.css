@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #F5F2EB;
+  --surface: #ECE7DC;
+  --border-fine: #D8D2C5;
+  --charcoal: #1C1B19;
+  --muted: #5E5A52;
+  --terracotta: #D94E28;
+  --forest: #2E4A3E;
+  --obsidian: #161513;
+  --obsidian-card: #23211E;
+  --obsidian-border: #35322D;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-border-fine: var(--border-fine);
+  --color-charcoal: var(--charcoal);
+  --color-muted: var(--muted);
+  --color-terracotta: var(--terracotta);
+  --color-forest: var(--forest);
+  --color-obsidian: var(--obsidian);
+  --color-obsidian-card: var(--obsidian-card);
+  --color-obsidian-border: var(--obsidian-border);
+  --font-serif: var(--font-metal-mania);
+  --font-sans: var(--font-dosis);
+  --font-mono: var(--font-dosis);
+}
+
+html {
+  scroll-behavior: auto;
+  background-color: var(--paper);
+  color: var(--charcoal);
+}
+
+body {
+  background-color: var(--paper);
+  color: var(--charcoal);
+  font-family: var(--font-dosis), system-ui, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-metal-mania), system-ui, sans-serif;
+}
+
+/* Editorial ticker animation */
+@keyframes ticker-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-ticker {
+  display: flex;
+  width: max-content;
+  animation: ticker-scroll 26s linear infinite;
+}
+
+.animate-ticker-slow {
+  display: flex;
+  width: max-content;
+  animation: ticker-scroll 45s linear infinite;
+}
+
+.animate-ticker:hover {
+  animation-play-state: paused;
+}
+
+/* Tactile dotted grid for desk workspace */
+.bg-desk-grid {
+  background-image: radial-gradient(#C8C1B2 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Subtle dark blueprint grid for 3D lab */
+.bg-lab-grid {
+  background-image:
+    linear-gradient(to right, rgba(245, 242, 235, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(245, 242, 235, 0.04) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #ECE7DC;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C4BDB0;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #D94E28;
+}

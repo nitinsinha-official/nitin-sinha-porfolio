@@ -1,0 +1,31 @@
+<svg width="440" height="520" viewBox="0 0 440 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Subtle warm pedestal shadow -->
+  <ellipse cx="220" cy="488" rx="138" ry="16" fill="#1C1B19" fill-opacity="0.14"/>
+  <!-- Editorial cutout silhouette / stylized portrait placeholder -->
+  <path d="M98 482C98 378 148 334 220 334C292 334 342 378 342 482H98Z" fill="#1C1B19"/>
+  <!-- Jacket collar / lapel details -->
+  <path d="M174 338L220 426L266 338" stroke="#D94E28" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M196 344L220 392L244 344H196Z" fill="#F5F2EB"/>
+  <!-- Neck -->
+  <rect x="195" y="278" width="50" height="68" rx="22" fill="#D4A37E"/>
+  <!-- Head -->
+  <rect x="150" y="138" width="140" height="162" rx="68" fill="#E0B18D"/>
+  <!-- Stylized Hair -->
+  <path d="M144 198C142 138 180 102 224 104C272 106 302 142 296 198C288 164 268 148 224 148C184 148 158 166 144 198Z" fill="#1C1B19"/>
+  <path d="M168 128C194 102 246 102 272 126" stroke="#D94E28" stroke-width="4" stroke-linecap="round"/>
+  <!-- Minimalist Glasses -->
+  <rect x="166" y="198" width="44" height="32" rx="8" stroke="#1C1B19" stroke-width="4.5" fill="#F5F2EB" fill-opacity="0.18"/>
+  <rect x="230" y="198" width="44" height="32" rx="8" stroke="#1C1B19" stroke-width="4.5" fill="#F5F2EB" fill-opacity="0.18"/>
+  <line x1="210" y1="212" x2="230" y2="212" stroke="#1C1B19" stroke-width="4.5"/>
+  <!-- Eyes & Smile -->
+  <circle cx="188" cy="214" r="4" fill="#1C1B19"/>
+  <circle cx="252" cy="214" r="4" fill="#1C1B19"/>
+  <path d="M198 256C210 268 232 268 242 256" stroke="#1C1B19" stroke-width="4" stroke-linecap="round"/>
+  <!-- Chest Pocket Badge -->
+  <rect x="258" y="394" width="46" height="22" rx="4" fill="#D94E28"/>
+  <text x="281" y="409" text-anchor="middle" fill="#F5F2EB" font-family="monospace" font-size="10" font-weight="bold">LEO</text>
+  <!-- Editorial corner crop marks -->
+  <path d="M26 42V22H46" stroke="#D94E28" stroke-width="2"/>
+  <path d="M414 42V22H394" stroke="#D94E28" stroke-width="2"/>
+  <text x="220" y="46" text-anchor="middle" fill="#5E5A52" font-family="monospace" font-size="11" letter-spacing="2">NITIN SINHA · CUTOUT</text>
+</svg>

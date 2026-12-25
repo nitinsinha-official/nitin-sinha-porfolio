@@ -1,0 +1,8 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#E3DDD0"/>
+  <rect x="70" y="65" width="260" height="170" rx="10" fill="#161513" stroke="#1C1B19" stroke-width="2"/>
+  <text x="95" y="112" fill="#D94E28" font-family="monospace" font-size="14">&lt;html&gt;</text>
+  <text x="115" y="140" fill="#F5F2EB" font-family="monospace" font-size="14">&lt;h1&gt;Hello World&lt;/h1&gt;</text>
+  <text x="115" y="168" fill="#9BB8A8" font-family="monospace" font-size="13">/* first css experiments */</text>
+  <text x="95" y="198" fill="#D94E28" font-family="monospace" font-size="14">&lt;/html&gt;</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#161513"/>
+  <text x="55" y="90" fill="#D94E28" font-family="monospace" font-size="13">#include &lt;stdio.h&gt;</text>
+  <text x="55" y="122" fill="#F5F2EB" font-family="monospace" font-size="13">int main() {</text>
+  <text x="75" y="154" fill="#9BB8A8" font-family="monospace" font-size="13">printf("CSIT Lab 01\n");</text>
+  <text x="75" y="186" fill="#F5F2EB" font-family="monospace" font-size="13">return 0;</text>
+  <text x="55" y="218" fill="#F5F2EB" font-family="monospace" font-size="13">}</text>
+</svg>

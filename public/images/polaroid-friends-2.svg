@@ -1,0 +1,8 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#ECE7DC"/>
+  <rect x="65" y="75" width="120" height="150" rx="10" fill="#1C1B19"/>
+  <rect x="215" y="75" width="120" height="150" rx="10" fill="#D94E28"/>
+  <text x="125" y="155" text-anchor="middle" fill="#F5F2EB" font-family="monospace" font-size="13">PITCH A</text>
+  <text x="275" y="155" text-anchor="middle" fill="#F5F2EB" font-family="monospace" font-size="13">SHIP B</text>
+  <path d="M185 150H215" stroke="#1C1B19" stroke-width="3" stroke-dasharray="4 4"/>
+</svg>

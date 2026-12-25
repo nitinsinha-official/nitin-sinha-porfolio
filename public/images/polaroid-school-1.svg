@@ -1,0 +1,8 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#ECE7DC"/>
+  <path d="M40 240H360" stroke="#1C1B19" stroke-width="2"/>
+  <rect x="85" y="95" width="230" height="145" rx="8" fill="#F5F2EB" stroke="#1C1B19" stroke-width="2"/>
+  <path d="M120 195L168 135L212 175L255 125L290 195H120Z" fill="#2E4A3E" fill-opacity="0.85"/>
+  <circle cx="145" cy="128" r="14" fill="#D94E28"/>
+  <text x="200" y="65" text-anchor="middle" fill="#1C1B19" font-family="monospace" font-size="12" letter-spacing="2">SCIENCE FAIR · MODEL 01</text>
+</svg>

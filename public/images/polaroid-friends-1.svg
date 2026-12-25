@@ -1,0 +1,8 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#2E4A3E"/>
+  <circle cx="200" cy="150" r="88" stroke="#F5F2EB" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="6 6"/>
+  <circle cx="145" cy="145" r="24" fill="#D94E28"/>
+  <circle cx="255" cy="155" r="18" fill="#F5F2EB"/>
+  <path d="M110 235C145 205 255 205 290 235" stroke="#F5F2EB" stroke-width="3" stroke-linecap="round"/>
+  <text x="200" y="55" text-anchor="middle" fill="#F5F2EB" font-family="monospace" font-size="12" letter-spacing="2">EVENING TURF · CRICKET</text>
+</svg>
